@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" role="img" aria-label="Root Canal Treatment">
+  <defs>
+    <linearGradient id="g4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5b2f2f"/>
+      <stop offset="100%" stop-color="#d69494"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="700" fill="url(#g4)"/>
+  <rect x="760" y="80" width="330" height="330" rx="42" fill="#ffffff20"/>
+  <text x="70" y="430" fill="#ffffff" font-size="88" font-family="Arial, sans-serif" font-weight="700">Root Canal</text>
+  <text x="70" y="500" fill="#fff1f1" font-size="40" font-family="Arial, sans-serif">Tooth-Saving Precision Care</text>
+</svg>

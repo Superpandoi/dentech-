@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" role="img" aria-label="Airflow Cleaning">
+  <defs>
+    <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#19444d"/>
+      <stop offset="100%" stop-color="#b6d7de"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="700" fill="url(#g2)"/>
+  <rect x="760" y="80" width="320" height="320" rx="36" fill="#ffffff22"/>
+  <text x="70" y="430" fill="#ffffff" font-size="88" font-family="Arial, sans-serif" font-weight="700">Airflow Cleaning</text>
+  <text x="70" y="500" fill="#eef8fa" font-size="40" font-family="Arial, sans-serif">Guided Biofilm Therapy</text>
+</svg>

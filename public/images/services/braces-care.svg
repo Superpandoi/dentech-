@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" role="img" aria-label="Braces Care">
+  <defs>
+    <linearGradient id="g3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1f3651"/>
+      <stop offset="100%" stop-color="#7eb7dc"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="700" fill="url(#g3)"/>
+  <circle cx="980" cy="180" r="170" fill="#ffffff20"/>
+  <text x="70" y="430" fill="#ffffff" font-size="88" font-family="Arial, sans-serif" font-weight="700">Braces Care</text>
+  <text x="70" y="500" fill="#edf3fb" font-size="40" font-family="Arial, sans-serif">Orthodontic Planning</text>
+</svg>

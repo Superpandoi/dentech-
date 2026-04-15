@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" role="img" aria-label="Dental Filling">
+  <defs>
+    <linearGradient id="g5" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#20473f"/>
+      <stop offset="100%" stop-color="#81c8b6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="700" fill="url(#g5)"/>
+  <circle cx="930" cy="180" r="190" fill="#ffffff1d"/>
+  <text x="70" y="430" fill="#ffffff" font-size="88" font-family="Arial, sans-serif" font-weight="700">Dental Filling</text>
+  <text x="70" y="500" fill="#eaf8f2" font-size="40" font-family="Arial, sans-serif">Cavity Repair Service</text>
+</svg>

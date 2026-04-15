@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" role="img" aria-label="Tooth Whitening">
+  <defs>
+    <linearGradient id="g7" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3f4f74"/>
+      <stop offset="100%" stop-color="#9ec7ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="700" fill="url(#g7)"/>
+  <circle cx="940" cy="180" r="180" fill="#ffffff20"/>
+  <text x="70" y="430" fill="#ffffff" font-size="88" font-family="Arial, sans-serif" font-weight="700">Tooth Whitening</text>
+  <text x="70" y="500" fill="#edf3ff" font-size="40" font-family="Arial, sans-serif">Professional Smile Brightening</text>
+</svg>

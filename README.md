@@ -1,33 +1,181 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+Dentech - Dental Clinic Management System
+A Laravel-based dental clinic management system designed for managing appointments, treatments, and patient records.
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+Project Group
 
-## About Laravel
+-Dave Ramos
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+-James Allawan
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+-Karl Eñola
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+-Relpando Saquilon
 
-## Learning Laravel
+//To run dentech
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework. You can also check out [Laravel Learn](https://laravel.com/learn), where you will be guided through building a modern Laravel application.
+create a database in phpMyAdmin name dentech_db
+then import dentech_db.zip
+copy the dentech file and paste it into htdocs in xampp folder
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
 
-## Laravel Sponsors
+in Vscode
+open terminal
+run: composer install, npm install, npm run build
+
+php artisan key:generate
+
+php artisan config:clear
+php artisan cache:clear
+php artisan storage:link
+
+php artisan serve//
+
+## Features
+
+- User authentication (Admin, Patient, Guest)
+- Appointment booking and management
+- Treatment catalog
+- Admin dashboard for managing appointments, treatments, and patients
+- Patient dashboard for viewing appointments
+- Responsive UI with Tailwind CSS
+
+## Prerequisites
+
+- PHP 8.1 or higher
+- Composer
+- Node.js and npm
+- MySQL or another database supported by Laravel
+- Web server (Apache/Nginx) or use Laravel's built-in server
+
+## Installation
+
+1. **Clone the repository:**
+   ```bash
+   git clone <repository-url>
+   cd studentportal
+   ```
+
+2. **Install PHP dependencies:**
+   ```bash
+   composer install
+   ```
+
+3. **Install Node.js dependencies:**
+   ```bash
+   npm install
+   ```
+
+4. **Environment Setup:**
+   - Copy the environment file:
+     ```bash
+     cp .env.example .env
+     ```
+   - Update `.env` with your database credentials and other settings:
+     ```env
+     APP_NAME="Dental Student Portal"
+     APP_ENV=local
+     APP_KEY=
+     APP_DEBUG=true
+     APP_URL=http://localhost
+
+     DB_CONNECTION=mysql
+     DB_HOST=127.0.0.1
+     DB_PORT=3306
+     DB_DATABASE=studentportal
+     DB_USERNAME=your_username
+     DB_PASSWORD=your_password
+     ```
+
+5. **Generate Application Key:**
+   ```bash
+   php artisan key:generate
+   ```
+
+6. **Database Setup:**
+   - Create a database in MySQL (e.g., `studentportal`)
+   - Run migrations:
+     ```bash
+     php artisan migrate
+     ```
+   - (Optional) Seed the database:
+     ```bash
+     php artisan db:seed
+     ```
+
+7. **Build Assets:**
+   ```bash
+   npm run build
+   ```
+
+8. **Serve the Application:**
+   - For development:
+     ```bash
+     php artisan serve
+     ```
+     Access at: http://localhost:8000
+
+   - Or configure your web server to point to the `public` directory.
+
+## Usage
+
+- **Admin Login:** Visit `/admin/login` (default credentials may be set in seeders)
+- **Patient Registration:** Visit `/auth/register`
+- **Guest Booking:** Available on the treatments page
+
+## Email Setup (Real Inbox Delivery)
+
+To send actual booking emails (on submit and on admin approval/cancellation/reschedule), configure SMTP in your .env file.
+
+1. Use Gmail SMTP values:
+
+```env
+MAIL_MAILER=smtp
+MAIL_HOST=smtp.gmail.com
+MAIL_PORT=587
+MAIL_ENCRYPTION=tls
+MAIL_USERNAME=your_gmail_address@gmail.com
+MAIL_PASSWORD=your_16_char_gmail_app_password
+MAIL_FROM_ADDRESS=your_gmail_address@gmail.com
+MAIL_FROM_NAME="Dental Student Portal"
+```
+
+2. Generate a Gmail App Password:
+
+- Enable 2-Step Verification on your Google account.
+- Open Google Account > Security > App passwords.
+- Create an app password and copy the 16-character value into MAIL_PASSWORD.
+
+3. Apply new settings:
+
+```bash
+php artisan config:clear
+php artisan cache:clear
+```
+
+4. Verify behavior:
+
+- Book an appointment as guest or logged-in user with an email in the booking form.
+- You should receive an immediate "booking received" email.
+- When admin confirms/cancels/reschedules, you should receive a status update email again.
+
+## Testing
+
+Run the test suite:
+```bash
+php artisan test
+```
+
+## Contributing
+
+1. Fork the repository
+2. Create a feature branch
+3. Make your changes
+4. Run tests
+5. Submit a pull request
+
+## License
+
+This project is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
 
 We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
 
